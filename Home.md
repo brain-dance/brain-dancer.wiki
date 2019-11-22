@@ -1,7 +1,7 @@
 # Brain Dancer
 ## Services
-* Video hosting: AWS S3 (25GB of storage)
-* Database: TBD
+* Video hosting: Cloudinary
+* Database: PostgreSQL
 
 ## Links
 * [Team Norms](https://docs.google.com/document/d/17YXEbREnhvronWkhFL5Eh2F2CYqIswq0tWKppkLJVzs/edit)
