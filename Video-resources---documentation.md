@@ -1,5 +1,5 @@
 ## WebM
-[Documentation](https://www.webmproject.org/docs)
+* [Documentation](https://www.webmproject.org/docs)
 
 ## Video.js
 * [Documentation](https://docs.videojs.com/)
@@ -8,8 +8,8 @@
 * [Upload example](https://github.com/collab-project/videojs-record/blob/master/examples/upload/simple.html)
 
 ## Videojs-Record
-[Github](https://github.com/collab-project/videojs-record)
+* [Github](https://github.com/collab-project/videojs-record)
 
 ## RecordRTC
-[Github](https://github.com/muaz-khan/RecordRTC)
-[Documentation](https://recordrtc.org/RecordRTC.html)
+* [Github](https://github.com/muaz-khan/RecordRTC)
+* [Documentation](https://recordrtc.org/RecordRTC.html)
