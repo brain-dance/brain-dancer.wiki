@@ -1,7 +1,25 @@
-# Brain Dancer
+# Coreo (aka Brain Dancer)
 ## Services
 * Video hosting: Cloudinary
+* Video processing: ffmpeg
 * Database: PostgreSQL
+* Deployment: Heroku
+
+## Technologies used
+* TensorFlow
+  * PoseNet pose estimation library
+* VideoJS
+  * videojs-record
+* Web Workers
+* React
+* Redux
+* Express
+* Sequelize
+* PostgreSQL
+
+## [Video Documentation](https://github.com/brain-dance/brain-dancer/wiki/Video-resources---documentation)
+
+## [Known issues](https://github.com/brain-dance/brain-dancer/wiki/Known-issues)
 
 ## Links
 * [Team Norms](https://docs.google.com/document/d/17YXEbREnhvronWkhFL5Eh2F2CYqIswq0tWKppkLJVzs/edit)
